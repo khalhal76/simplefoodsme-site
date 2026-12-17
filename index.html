@@ -105,14 +105,10 @@
   @media (max-width:720px){.badges{grid-template-columns:1fr 1fr}}
 
   /* market */
-  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
-  .grid3 figure{margin:0}
-  .grid3 img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px}
-  .grid3 figcaption{margin-top:10px}
-  .grid3 figcaption b{display:block}
-  .grid3 figcaption span{color:var(--ink-2);font-size:.92rem}
-  @media (max-width:860px){.grid3{grid-template-columns:1fr 1fr}}
-  @media (max-width:520px){.grid3{grid-template-columns:1fr}}
+  .strip-sec{padding-top:48px;padding-bottom:48px}
+  .strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:14px}
+  .strip img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px}
+  @media (max-width:860px){.strip{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:38%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.strip img{scroll-snap-align:start}}
 
   /* app */
   .app{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
@@ -260,18 +256,16 @@
     </div>
   </section>
 
-  <section aria-label="In market">
+  <section class="strip-sec" aria-label="In market">
     <div class="wrap">
       <div class="eyebrow" style="color:var(--green)">In market</div>
-      <h2>On shelf, and out where people move.</h2>
-      <p class="lead">Listed and merchandised in modern trade and convenience, and in people's hands at marathons, tastings and weekend events.</p>
-      <div class="grid3">
-        <figure><img src="img/shelf-modern-trade.jpg" alt="Gnuts bars on a healthy snacking shelf" loading="lazy"><figcaption><b>Modern trade</b><span>Planogrammed in healthy snacking.</span></figcaption></figure>
-        <figure><img src="img/shelf-gondola.jpg" alt="Gnuts display at a checkout gondola end" loading="lazy"><figcaption><b>Gondola end</b><span>Secondary display by confectionery.</span></figcaption></figure>
-        <figure><img src="img/shelf-convenience.jpg" alt="Gnuts floor stand in a convenience store" loading="lazy"><figcaption><b>Convenience</b><span>Counter and floor units at impulse.</span></figcaption></figure>
-        <figure><img src="img/marathon.jpg" alt="Runners with Gnuts bars after a marathon" loading="lazy"><figcaption><b>Marathon sampling</b><span>Bars in hand at the finish line.</span></figcaption></figure>
-        <figure><img src="img/tasting.jpg" alt="In-store Gnuts tasting stand" loading="lazy"><figcaption><b>In-store tasting</b><span>Turning an aisle walk into a first buy.</span></figcaption></figure>
-        <figure><img src="img/events.jpg" alt="Gnuts branding at an outdoor event" loading="lazy"><figcaption><b>Events</b><span>Where our shoppers spend the weekend.</span></figcaption></figure>
+      <div class="strip">
+        <img src="img/shelf-modern-trade.jpg" alt="Gnuts bars on a healthy snacking shelf" loading="lazy">
+        <img src="img/shelf-gondola.jpg" alt="Gnuts display at a checkout gondola end" loading="lazy">
+        <img src="img/shelf-convenience.jpg" alt="Gnuts floor stand in a convenience store" loading="lazy">
+        <img src="img/marathon.jpg" alt="Runners with Gnuts bars after a marathon" loading="lazy">
+        <img src="img/tasting.jpg" alt="In-store Gnuts tasting stand" loading="lazy">
+        <img src="img/events.jpg" alt="Gnuts branding at an outdoor event" loading="lazy">
       </div>
     </div>
   </section>
