@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Simple Foods Lebanon | Better-for-you snacks, made simple</title>
+<title>Simple Foods Lebanon | More protein, made simple</title>
 <meta name="description" content="Simple Foods Lebanon Company S.A.R.L. is the food company behind the Gnuts protein bar and the Protein Hunter app. Trade, import, export and distribution of better-for-you snacks across the region.">
 <link rel="icon" type="image/png" href="img/logo-simplefoods.png">
 <style>
@@ -37,6 +37,12 @@
   .hero .wrap{position:relative;z-index:1;padding-bottom:72px;padding-top:120px}
   .hero h1{font-size:clamp(2.6rem,7vw,5.4rem);font-weight:900;max-width:820px}
   .hero h1 span{color:var(--gold)}
+  .brand-tab{display:inline-flex;align-items:center;gap:12px;padding:10px 22px 10px 14px;border-radius:999px;background:rgba(10,14,12,.55);border:1px solid rgba(255,255,255,.35);color:#fff;font-weight:700;text-decoration:none;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:background .2s,border-color .2s}
+  .brand-tab:hover{background:rgba(10,14,12,.75);border-color:var(--gold)}
+  .brand-tab img{display:block}
+  .brand-tab .bt-gnuts{height:34px;width:auto;margin:-6px -4px}
+  .brand-tab .bt-ph{height:34px;width:34px;border-radius:9px}
+  .hero-link{display:inline-block;margin-top:18px;color:#f1efe8;font-weight:600;text-decoration:underline;text-underline-offset:4px}
   .hero p{font-size:1.2rem;max-width:620px;margin:20px 0 0;color:#f1efe8}
   .btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
   .btn{display:inline-block;padding:14px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:.98rem}
@@ -150,12 +156,13 @@
   <section class="hero" aria-label="Introduction">
     <div class="wrap">
       <div class="eyebrow">Simple Foods Lebanon</div>
-      <h1>Better-for-you snacking, <span>made simple.</span></h1>
-      <p>We build and distribute food brands that fit a busy life: high-protein snacks, honest labels and prices for every day.</p>
+      <h1>More protein, <span>made simple.</span></h1>
+      <p>A bar in your hand, a coach in your pocket. Gnuts high-protein bars and the Protein Hunter app make your daily protein easy to reach.</p>
       <div class="btns">
-        <a class="btn btn-gold" href="#gnuts">Meet Gnuts</a>
-        <a class="btn btn-ghost" href="#contact">Trade enquiries</a>
+        <a class="brand-tab" href="#gnuts"><img src="img/logo-gnuts.png" alt="Gnuts" class="bt-gnuts"><span>protein bars</span></a>
+        <a class="brand-tab" href="#protein-hunter"><img src="img/protein-hunter-icon.png" alt="" class="bt-ph"><span>Protein Hunter app</span></a>
       </div>
+      <a class="hero-link" href="#contact">Trade enquiries &rarr;</a>
     </div>
   </section>
 
